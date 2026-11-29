@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-27 02:58:12 UTC",
+  "run_id": "plataforma-eventos_11c3",
+  "run_name": "plataforma-eventos_11c3",
+  "scope": {
+    "targets": [
+      {
+        "type": "local_code",
+        "details": {
+          "target_path": "C:\\Users\\Ryan\\Downloads\\plataforma_eventos",
+          "workspace_subdir": "plataforma_eventos"
+        },
+        "original": "C:\\Users\\Ryan\\Downloads\\plataforma_eventos"
+      }
+    ],
+    "scan_mode": "deep",
+    "scope_mode": "auto",
+    "diff_scope": {
+      "active": false,
+      "mode": "auto"
+    },
+    "instruction": ""
+  },
+  "summary": {
+    "surfaces_reviewed": 1,
+    "outcomes": {
+      "not_applicable": 1
+    },
+    "findings_filed": 0,
+    "gaps": 0
+  },
+  "machine_observed": {
+    "agents": [
+      {
+        "agent_id": "a31e6465",
+        "agent_name": "Root Agent",
+        "status": "running",
+        "skills": [],
+        "task": "\n\nLocal Codebases: - C:\\Users\\Ryan\\Downloads\\plataforma_eventos (available at: /workspace/plataforma_eventos; this is the user's real directory, mounted live and writable — .git/.agents/.codex are read-only)",
+        "is_root": true
+      }
+    ],
+    "skills_exercised": [],
+    "findings_filed": 0,
+    "source": "runtime"
+  },
+  "completeness": {
+    "complete": false,
+    "scan_status": "completed",
+    "exit_reason": null,
+    "caveats": [
+      "1 agent(s) did not finish cleanly (Root Agent); any surface they held is under-covered."
+    ]
+  },
+  "entries": [
+    {
+      "surface": "/workspace/plataforma_eventos",
+      "risk_area": "Source Code Security Assessment",
+      "outcome": "not_applicable",
+      "outcome_label": "Not applicable",
+      "evidence": "Repository directory is empty; no source code or application files present.",
+      "recorded_by": "Root Agent",
+      "recorded_at": "2026-11-27 02:56:53 UTC",
+      "updated_at": "",
+      "previous_outcomes": [],
+      "source": "agent_reported"
+    }
+  ],
+  "gaps": []
+}
